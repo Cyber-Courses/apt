@@ -1,14 +1,14 @@
 Package: cyber-ctf
-Version: 1.9.0
+Version: 2.0.0
 Architecture: amd64
 Maintainer: Cyber-Courses
-Installed-Size: 65518
+Installed-Size: 124940
 Depends: pkexec | policykit-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: pool/main/c/cyber-ctf/cyber-ctf_1.9.0_amd64.deb
-Size: 21634620
-MD5sum: ee27129e5707c90576e702eddeb370c7
-SHA1: ac25cc0ec845c675f7212b7daa7ea36c7b831c85
-SHA256: 18b8527fa325a224009cd61379620d6b59e3d46a6a9d5c236b859957193f7fbd
+Filename: pool/main/c/cyber-ctf/cyber-ctf_2.0.0_amd64.deb
+Size: 42661336
+MD5sum: 4db6f1eb4e5a8f4a60eff94ecc9f1c6b
+SHA1: a8fb3ac63422538a892c8902c5b13d39369b8959
+SHA256: 30fb46bb0757ce29b710f89039001eb23efd5bdf588e0d4de0ec57cfcfe65382
 Priority: optional
 Description: CyberCTF desktop launcher: runs Docker and VM labs locally
  (none)
