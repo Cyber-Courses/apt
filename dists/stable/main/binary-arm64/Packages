@@ -1,15 +1,16 @@
 Package: cyber-ctf
-Version: 2.0.1
+Version: 2.1.0
 Architecture: arm64
 Maintainer: Cyber-Courses
-Installed-Size: 119138
+Installed-Size: 121517
 Depends: pkexec | policykit-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: pool/main/c/cyber-ctf/cyber-ctf_2.0.1_arm64.deb
-Size: 42832834
-MD5sum: 41b89038d391adbfbe825b0c76ab6014
-SHA1: 2eeae2ed4180420ffc39335b544b1d5485daa115
-SHA256: 6891827c646aed9e32ddb899bcf1132f03a45e098c759712d2442ed474d03df0
+Filename: pool/main/c/cyber-ctf/cyber-ctf_2.1.0_arm64.deb
+Size: 43819432
+MD5sum: 2dc487f7c94f9ebae9653da9e5eb8b14
+SHA1: 9722de4f0e13759e47210ba9cff56946f38a7578
+SHA256: 578818aab730f7d1efac39b94c5b161a17d60205649bfd7e59de667d7bc06d4a
 Priority: optional
-Description: CyberCTF desktop launcher: runs Docker and VM labs locally
- (none)
+Homepage: https://www.cyberctf.org/en/launcher
+Description: Hands-on cybersecurity labs on your own machine
+ Cyber CTF is the desktop launcher for hands-on cybersecurity labs. Pick a lab, press Start, and a deliberately vulnerable environment builds itself, with your own attack box already on the lab network. Run labs on this computer (Docker, or virtual machines), on your own Proxmox VE or VMware ESXi server, or in your own AWS, Azure or Google Cloud account.
 
