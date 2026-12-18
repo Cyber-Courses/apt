@@ -1,14 +1,14 @@
 Package: cyber-ctf
-Version: 2.2.0
+Version: 2.3.0
 Architecture: arm64
 Maintainer: Cyber-Courses
-Installed-Size: 122758
+Installed-Size: 123043
 Depends: pkexec | policykit-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: pool/main/c/cyber-ctf/cyber-ctf_2.2.0_arm64.deb
-Size: 44371886
-MD5sum: 838714e7276633200e14bdce6bc6df12
-SHA1: 2d39861346c471be9b17e8984d07119f3af524fd
-SHA256: 1d27b0c3851a5b02d7a34565eaaaa50c1933795d7561d141310764a81327efc0
+Filename: pool/main/c/cyber-ctf/cyber-ctf_2.3.0_arm64.deb
+Size: 44418676
+MD5sum: f63305995572d7f6afd881159ea99486
+SHA1: 4786e3f795bceedb42e331c67e6aa257380f16d2
+SHA256: a1d736b3921849d50a02e766875ff30b974451e4034c237202501156d302944c
 Priority: optional
 Homepage: https://www.cyberctf.org/en/launcher
 Description: Hands-on cybersecurity labs on your own machine
